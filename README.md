@@ -8,7 +8,7 @@ Trabalho da avaliação final da disciplina **Mudança de Clima e Sociedade**, t
 
 > Se conhecemos as causas das mudanças climáticas há décadas, por que as emissões globais continuam tão elevadas?
 
-O trabalho responde à pergunta com um carrossel de seis imagens para público não especializado. Ele compara as emissões globais de 1990 e 2025, usa uma frota hipotética para mostrar como o consumo total pode subir mesmo com veículos mais eficientes e discute o apoio público aos combustíveis fósseis e a distribuição desigual das emissões do consumo familiar. A última imagem usa o transporte coletivo para explicar a diferença entre mitigação e adaptação.
+O trabalho responde à pergunta com um carrossel de seis imagens para público não especializado. Ele compara as emissões globais de 1990 e 2025, mostra por que as emissões do transporte cresceram apesar dos ganhos de eficiência e discute o apoio público aos combustíveis fósseis e a distribuição desigual das emissões do consumo familiar. A última imagem usa o transporte coletivo para explicar a diferença entre mitigação e adaptação.
 
 A ficha científica reúne três conclusões, as evidências e seus limites de interpretação, cinco referências clicáveis e a declaração de uso de IA. Ela explica por que os dados mostram um aumento das emissões entre 1990 e 2025, embora a diferença entre 2024 e 2025 esteja dentro da margem de incerteza.
 
@@ -37,7 +37,7 @@ Os PNGs de `output/instagram/` têm **1080 × 1350 pixels**. Os números nos nom
 | --- | --- |
 | [01-Capa.png](output/instagram/01-Capa.png) | Abre a discussão com uma cidade ilustrada e a pergunta sobre as emissões. |
 | [02-Emissoes-globais.png](output/instagram/02-Emissoes-globais.png) | Compara as emissões globais anuais de 1990 e 2025 e explica o limite da comparação com 2024. |
-| [03-Caminhoes.png](output/instagram/03-Caminhoes.png) | Mostra, com um exemplo hipotético, como a frota pode usar mais diesel mesmo gastando menos por quilômetro. |
+| [03-Caminhoes.png](output/instagram/03-Caminhoes.png) | Mostra o crescimento médio anual das emissões mundiais do transporte, com dados do IPCC para 2010 a 2019. |
 | [04-Combustiveis-fosseis.png](output/instagram/04-Combustiveis-fosseis.png) | Apresenta a estimativa do apoio público a carvão, petróleo e gás em 2024. |
 | [05-Consumo-das-familias.png](output/instagram/05-Consumo-das-familias.png) | Usa 10 e 50 casas para mostrar o tamanho dos grupos e barras para comparar suas parcelas das emissões do consumo familiar. |
 | [06-Transporte-e-clima.png](output/instagram/06-Transporte-e-clima.png) | Usa o ônibus e a sombra no ponto para ilustrar mitigação e adaptação. |
