@@ -35,11 +35,11 @@ Os PNGs de `output/instagram/` têm **1080 × 1350 pixels**. Os números nos nom
 
 | Arquivo | Conteúdo |
 | --- | --- |
-| [01-Capa.png](output/instagram/01-Capa.png) | Apresenta a pergunta e o que a ciência já conhecia em 1990. |
+| [01-Capa.png](output/instagram/01-Capa.png) | Abre a discussão com uma cidade ilustrada e a pergunta sobre as emissões. |
 | [02-Emissoes-globais.png](output/instagram/02-Emissoes-globais.png) | Compara as emissões globais anuais de 1990 e 2025 e explica o limite da comparação com 2024. |
 | [03-Caminhoes.png](output/instagram/03-Caminhoes.png) | Mostra, com um exemplo hipotético, como a frota pode usar mais diesel mesmo gastando menos por quilômetro. |
 | [04-Combustiveis-fosseis.png](output/instagram/04-Combustiveis-fosseis.png) | Apresenta a estimativa do apoio público a carvão, petróleo e gás em 2024. |
-| [05-Consumo-das-familias.png](output/instagram/05-Consumo-das-familias.png) | Compara a parcela das emissões do consumo familiar atribuída às 10 famílias que mais emitem por pessoa e às 50 que menos emitem, a cada 100 famílias. |
+| [05-Consumo-das-familias.png](output/instagram/05-Consumo-das-familias.png) | Usa 10 e 50 casas para mostrar o tamanho dos grupos e barras para comparar suas parcelas das emissões do consumo familiar. |
 | [06-Transporte-e-clima.png](output/instagram/06-Transporte-e-clima.png) | Usa o ônibus e a sombra no ponto para ilustrar mitigação e adaptação. |
 
 ## Como editar e compilar no Overleaf
